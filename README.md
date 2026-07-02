@@ -1,0 +1,1 @@
+# PWC-Club-Screenshot-Stitcher
